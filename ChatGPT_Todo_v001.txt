@@ -1,0 +1,13 @@
+
+AS Electricidad — TODO v001 (mockup HTML/CSS)
+
+1) Verificar contenido y textos finales en español (nombres de servicios, contacto).
+2) Reemplazar imágenes placeholder (Unsplash) por activos propios comprimidos (WebP).
+3) Crear una plantilla “detalle de servicio” (service.html?id=solar) y enlazar desde Servicios.
+4) Conectar formulario de contacto con backend o proveedor (Netlify Forms, Formspree o API propia).
+5) Agregar íconos SVG consistentes a las tarjetas de servicio.
+6) Incorporar SEO técnico: meta OG por página, sitemap.xml, robots.txt, y schema.org.
+7) QA de accesibilidad (contrastes, orden de tabulación, labels), y Lighthouse > 95.
+8) Publicación: subir a Netlify/Vercel y configurar dominio.
+
+Milestone siguiente: v002 → Detalle de servicio + formulario funcional + assets optimizados.
